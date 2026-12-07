@@ -1,0 +1,7 @@
+6
+Fruit 10
+Fruit NA
+Vegetable 20
+Vegetable NA
+Fruit 30
+Vegetable 40

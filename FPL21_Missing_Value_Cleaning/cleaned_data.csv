@@ -1,6 +1,7 @@
 Category,Value
-A,10.0
-A,10.0
-B,20.0
-B,30.0
-B,25.0
+Fruit,10.0
+Fruit,20.0
+Vegetable,20.0
+Vegetable,30.0
+Fruit,30.0
+Vegetable,40.0
