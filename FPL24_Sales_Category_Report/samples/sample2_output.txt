@@ -1,0 +1,5 @@
+Total Revenue: 200.00
+Top Product: Apple
+Category-wise Revenue:
+Office: 200.00
+Chart saved successfully.

@@ -1,0 +1,6 @@
+Total Revenue: 275.00
+Top Product: Bag
+Category-wise Revenue:
+Accessories: 150.00
+Stationery: 125.00
+Chart saved successfully.
