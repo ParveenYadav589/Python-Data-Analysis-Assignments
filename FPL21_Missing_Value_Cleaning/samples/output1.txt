@@ -1,0 +1,5 @@
+Missing Values Filled: 2
+Category Averages:
+A: 10.00
+B: 25.00
+Saved: cleaned_data.csv

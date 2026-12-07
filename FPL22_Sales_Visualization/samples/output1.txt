@@ -1,0 +1,4 @@
+Total Sales: 5901.50
+Highest Sales Label: March
+Highest Sales Value: 1800.00
+Charts saved: sales_line.png and sales_bar.png
