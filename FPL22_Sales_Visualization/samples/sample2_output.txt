@@ -1,0 +1,4 @@
+Total Sales: 1200.00
+Highest Sales Label: Pen
+Highest Sales Value: 500.00
+Charts saved: sales_line.png and sales_bar.png

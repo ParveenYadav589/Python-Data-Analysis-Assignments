@@ -1,0 +1,4 @@
+Total Sales: 250.00
+Highest Sales Label: South
+Highest Sales Value: 250.00
+Charts saved: sales_line.png and sales_bar.png

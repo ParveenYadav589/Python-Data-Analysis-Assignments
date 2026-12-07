@@ -1,0 +1,4 @@
+3
+Pen 500
+Book 500
+Pencil 200
